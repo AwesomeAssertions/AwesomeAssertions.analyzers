@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1793660964094,
+  "lastUpdate": 1796158096364,
   "repoUrl": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers",
   "entries": {
     "AwesomeAssertions.Analyzers Benchmark": [
@@ -16628,6 +16628,42 @@ window.BENCHMARK_DATA = {
             "value": 192.33253484567007,
             "unit": "ns",
             "range": "± 2.124227556590101"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "ec74b67d518ea5d7146f0b05febdd151e7977902",
+          "message": "chore(deps): update dependency coverlet.collector to 10.1.1 (#170)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-01T21:46:47+01:00",
+          "tree_id": "2f7897885562ccd5e1dde6f6e1de3b450813809d",
+          "url": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers/commit/ec74b67d518ea5d7146f0b05febdd151e7977902"
+        },
+        "date": 1796158095148,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.MinimalCompilation_SingleSource_ObjectStatement_Analyzing",
+            "value": 181.62166678905487,
+            "unit": "ns",
+            "range": "± 1.1211047550360382"
+          },
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.SmallCompilation_MultipleSources_StringAssertions_Analyzing",
+            "value": 171.5915910720825,
+            "unit": "ns",
+            "range": "± 0.8997673724747489"
           }
         ]
       }
