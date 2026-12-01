@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796158190694,
+  "lastUpdate": 1796158260102,
   "repoUrl": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers",
   "entries": {
     "AwesomeAssertions.Analyzers Benchmark": [
@@ -16736,6 +16736,42 @@ window.BENCHMARK_DATA = {
             "value": 112.77076402131249,
             "unit": "ns",
             "range": "± 2.3467742164694196"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "03387c95ac76e60b3b34ef267aa561b66e6a85df",
+          "message": "chore(deps): update dotnet monorepo to 5.12.0 (#174)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-01T21:48:23+01:00",
+          "tree_id": "ca45d6a34016865b5e039f00f22521ab5dbd800e",
+          "url": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers/commit/03387c95ac76e60b3b34ef267aa561b66e6a85df"
+        },
+        "date": 1796158258651,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.MinimalCompilation_SingleSource_ObjectStatement_Analyzing",
+            "value": 186.37418426573277,
+            "unit": "ns",
+            "range": "± 3.2444307320111023"
+          },
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.SmallCompilation_MultipleSources_StringAssertions_Analyzing",
+            "value": 208.95363146066666,
+            "unit": "ns",
+            "range": "± 4.7943824499566805"
           }
         ]
       }
