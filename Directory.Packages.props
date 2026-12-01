@@ -3,7 +3,7 @@
       <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     </PropertyGroup>
     <ItemGroup>
-		<PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.9.0" />
+		<PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.12.0" />
       <!--
         Microsoft.CodeAnalysis.CSharp* packages must have a version a low as possible because they determine the minimum required .NET SDK version for using the analyzer.
         https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers/issues/6#issuecomment-2838984849
