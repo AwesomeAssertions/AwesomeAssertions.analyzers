@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796158096364,
+  "lastUpdate": 1796158155925,
   "repoUrl": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers",
   "entries": {
     "AwesomeAssertions.Analyzers Benchmark": [
@@ -16664,6 +16664,42 @@ window.BENCHMARK_DATA = {
             "value": 171.5915910720825,
             "unit": "ns",
             "range": "± 0.8997673724747489"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "88249d8dcbc07fafff2f38bc755c12e0add9a6c8",
+          "message": "chore(deps): update dependency renovate to v44.264.1 (#173)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-01T21:47:52+01:00",
+          "tree_id": "c2a3cede423d6848b1b6fd8a3f500f1bb61841da",
+          "url": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers/commit/88249d8dcbc07fafff2f38bc755c12e0add9a6c8"
+        },
+        "date": 1796158155132,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.MinimalCompilation_SingleSource_ObjectStatement_Analyzing",
+            "value": 171.4707590511867,
+            "unit": "ns",
+            "range": "± 1.5198797061247333"
+          },
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.SmallCompilation_MultipleSources_StringAssertions_Analyzing",
+            "value": 175.38713568907517,
+            "unit": "ns",
+            "range": "± 0.4188394033050107"
           }
         ]
       }
