@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798808598002,
+  "lastUpdate": 1798816063104,
   "repoUrl": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers",
   "entries": {
     "AwesomeAssertions.Analyzers Benchmark": [
@@ -17024,6 +17024,42 @@ window.BENCHMARK_DATA = {
             "value": 127.7352533681052,
             "unit": "ns",
             "range": "± 0.5150129827917529"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "dd25e2d00a61da6387b9240f2ddb347754c305a5",
+          "message": "chore(deps): update dependency nunit to 5.1.0 (#179)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2027-01-01T16:06:04+01:00",
+          "tree_id": "277fb1a684f55ef540ab7a54a940ca71672ec3fc",
+          "url": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers/commit/dd25e2d00a61da6387b9240f2ddb347754c305a5"
+        },
+        "date": 1798816062171,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.MinimalCompilation_SingleSource_ObjectStatement_Analyzing",
+            "value": 190.36698630650838,
+            "unit": "ns",
+            "range": "± 1.810072704147196"
+          },
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.SmallCompilation_MultipleSources_StringAssertions_Analyzing",
+            "value": 205.58492240309715,
+            "unit": "ns",
+            "range": "± 3.7836975940400284"
           }
         ]
       }
