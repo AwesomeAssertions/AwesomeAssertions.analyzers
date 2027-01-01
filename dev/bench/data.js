@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798808310703,
+  "lastUpdate": 1798808324144,
   "repoUrl": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers",
   "entries": {
     "AwesomeAssertions.Analyzers Benchmark": [
@@ -16880,6 +16880,42 @@ window.BENCHMARK_DATA = {
             "value": 214.5457679748535,
             "unit": "ns",
             "range": "± 1.266832371372137"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "179134afbe13a2ffaa7ecd55054f444246a97b40",
+          "message": "chore(deps): update dependency nunit3testadapter to 6.4.0 (#180)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2027-01-01T13:57:16+01:00",
+          "tree_id": "45a0bbf9dae9e2f6e017f387635a5a29142e9049",
+          "url": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers/commit/179134afbe13a2ffaa7ecd55054f444246a97b40"
+        },
+        "date": 1798808323460,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.MinimalCompilation_SingleSource_ObjectStatement_Analyzing",
+            "value": 178.95096928732735,
+            "unit": "ns",
+            "range": "± 1.48007650466007"
+          },
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.SmallCompilation_MultipleSources_StringAssertions_Analyzing",
+            "value": 176.77572682698568,
+            "unit": "ns",
+            "range": "± 2.4785871827545085"
           }
         ]
       }
