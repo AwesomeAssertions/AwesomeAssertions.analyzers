@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798816063104,
+  "lastUpdate": 1798816064581,
   "repoUrl": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers",
   "entries": {
     "AwesomeAssertions.Analyzers Benchmark": [
@@ -17060,6 +17060,42 @@ window.BENCHMARK_DATA = {
             "value": 205.58492240309715,
             "unit": "ns",
             "range": "± 3.7836975940400284"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "15083b153862a1e7fc829e79604edf54fd7d9dcd",
+          "message": "chore(deps): update mstest monorepo to 4.5.3 (#177)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2027-01-01T16:05:50+01:00",
+          "tree_id": "bb430aa77b42f67e329cad92b2f04f2fef28fbed",
+          "url": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers/commit/15083b153862a1e7fc829e79604edf54fd7d9dcd"
+        },
+        "date": 1798816063363,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.MinimalCompilation_SingleSource_ObjectStatement_Analyzing",
+            "value": 94.264680960904,
+            "unit": "ns",
+            "range": "± 3.570947385927487"
+          },
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.SmallCompilation_MultipleSources_StringAssertions_Analyzing",
+            "value": 95.40602085420063,
+            "unit": "ns",
+            "range": "± 1.9586227030918053"
           }
         ]
       }
