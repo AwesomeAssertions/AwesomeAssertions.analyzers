@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798808328364,
+  "lastUpdate": 1798808426723,
   "repoUrl": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers",
   "entries": {
     "AwesomeAssertions.Analyzers Benchmark": [
@@ -16952,6 +16952,42 @@ window.BENCHMARK_DATA = {
             "value": 148.52630386352538,
             "unit": "ns",
             "range": "± 0.8745424308544555"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "18b838cf8741db53e912e7bcdad1884ef3dfcaa7",
+          "message": "chore(deps): update dependency microsoft.net.test.sdk to 18.13.0 (#178)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2027-01-01T13:58:00+01:00",
+          "tree_id": "f9f1f24191a097f54720aedf9d2a864be4e740eb",
+          "url": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers/commit/18b838cf8741db53e912e7bcdad1884ef3dfcaa7"
+        },
+        "date": 1798808425866,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.MinimalCompilation_SingleSource_ObjectStatement_Analyzing",
+            "value": 192.20946809450786,
+            "unit": "ns",
+            "range": "± 1.3407651636294649"
+          },
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.SmallCompilation_MultipleSources_StringAssertions_Analyzing",
+            "value": 217.20199673175813,
+            "unit": "ns",
+            "range": "± 0.6362139964873841"
           }
         ]
       }
