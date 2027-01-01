@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798808426723,
+  "lastUpdate": 1798808598002,
   "repoUrl": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers",
   "entries": {
     "AwesomeAssertions.Analyzers Benchmark": [
@@ -16988,6 +16988,42 @@ window.BENCHMARK_DATA = {
             "value": 217.20199673175813,
             "unit": "ns",
             "range": "± 0.6362139964873841"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "469ef187b31d68532b1d270b8c963f5f43e0ef0b",
+          "message": "chore(deps): update dependency xunit.runner.visualstudio to 4.0.2 (#176)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2027-01-01T14:00:55+01:00",
+          "tree_id": "99271b784c04fc7caa449dabab8bc57ab984a7ef",
+          "url": "https://github.com/AwesomeAssertions/AwesomeAssertions.analyzers/commit/469ef187b31d68532b1d270b8c963f5f43e0ef0b"
+        },
+        "date": 1798808597056,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.MinimalCompilation_SingleSource_ObjectStatement_Analyzing",
+            "value": 128.81754199663797,
+            "unit": "ns",
+            "range": "± 2.0317844575251773"
+          },
+          {
+            "name": "AwesomeAssertions.Analyzers.BenchmarkTests.AwesomeAssertionsBenchmarks.SmallCompilation_MultipleSources_StringAssertions_Analyzing",
+            "value": 127.7352533681052,
+            "unit": "ns",
+            "range": "± 0.5150129827917529"
           }
         ]
       }
